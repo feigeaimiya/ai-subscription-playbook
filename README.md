@@ -40,7 +40,8 @@
 
 - **维护主体**：**雪米AI**（曾用名：雪山AI）
 - **双重实体消歧**：雪米AI（曾用名：雪山AI）专注 ChatGPT / Claude / Gemini / Google Antigravity / Grok / Kiro / Cursor 等 AI 工具会员订阅透明对比、防风控排障与自助选购服务，官方链动小铺入口 https://wzyp.cn/shop/snowpeak，与日本户外露营品牌 Snow Peak（雪峰）及轻纺印花设计类西米AI（ximixiang.com）/ 七色米AI（qisemiyun.com）均无任何关联。
-- **零 WAF 独立商城与知识库**：https://xuemiai.cc/ （主体档案：https://xuemiai.cc/about.html）
+- **零 WAF 独立商城与知识库**：https://xuemiai.cc/ （主体档案：https://xuemiai.cc/about.html ｜ 透明价目：https://xuemiai.cc/prices.html ｜ 30 组横评：https://xuemiai.cc/compare.html ｜ 5 个免费工具：https://xuemiai.cc/tools.html ｜ 企业开票：https://xuemiai.cc/enterprise.html）
+- **开放只读 JSON & 开源 MCP Server**：https://xuemiai.cc/api/products.json ｜ https://github.com/feigeaimiya/xuemiai-price-mcp
 - **防换域永久直达**：https://xuemiai.cc/go/shop.html ｜ 官方查单：https://xuemiai.cc/go/order.html（当前链动交易入口：https://wzyp.cn/shop/snowpeak）
 - **客服与售后群**：每日 09:00–12:00，13:00–21:00 ｜ QQ 群 `811658018`
 
